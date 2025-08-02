@@ -1,0 +1,25 @@
+{
+  "name": "web-huggingface-metadata",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@huggingface/inference": "^2.8.1",
+    "@langchain/community": "^0.3.45",
+    "@langchain/openai": "^0.5.11",
+    "langchain": "^0.3.27"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}

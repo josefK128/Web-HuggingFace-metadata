@@ -1,0 +1,20 @@
+{
+  "extras":{
+    "metadata": "Aperture Finance is a decentralized finance (DeFi) platform designed to provide users with automated, cross-chain investment strategies.  The platform aims to simplify complex DeFi activities like yield farming, staking, and borrowing by offering structured financial products.  It seeks to provide access to these strategies on multiple blockchain networks, which allows users to optimize their yield without needing to interact with various blockchains manually.
+
+
+Key Features and Applications:
+
+Automated Yield Strategies: Aperture offers pre-designed, automated yield farming and staking strategies that are optimized to generate returns across different blockchain ecosystems. This eliminates the need for users to manually manage their positions on multiple platforms.
+
+Cross-Chain Investment: Users can access investment strategies across various blockchain networks like Ethereum, Binance Smart Chain, Terra, and more, without needing to interact with each chain directly. This enables greater flexibility and diversification of assets.
+
+DeFi Aggregation: Aperture Finance serves as an aggregator that combines different DeFi protocols, offering users access to multiple yield-generating opportunities from a single platform. This makes it easier for users to manage their DeFi investments.
+
+Risk Management Tools: The platform includes tools to manage risks associated with DeFi, such as impermanent loss protection and strategy monitoring, ensuring that users can optimize their returns with less exposure to potential losses.
+
+
+The overall goal of Aperture Finance is to make complex DeFi investment opportunities more accessible and user-friendly by abstracting the technical complexities and providing automated solutions."
+
+  }
+}
